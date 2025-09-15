@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mostafa Mohamed Halim — Data Analyst Portfolio</title>
+  <meta name="description" content="Data Analyst portfolio for Mostafa Mohamed Halim Sabri — Python, SQL, Excel, Power BI, scikit‑learn. Projects: Fraud Detection, Customer Segmentation, Student Performance Insights." />
+  <meta property="og:title" content="Mostafa Mohamed Halim — Data Analyst Portfolio" />
+  <meta property="og:description" content="Turning data into clear, actionable insights. Python • SQL • Excel • Power BI" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --muted: #111;
+      --card: #0f0f10;
+      --text: #f3f3f3;
+      --sub: #b9b9b9;
+      --acc: #ffffff;
+      --line: #1c1c1c;
+      --pill: #151515;
+      --shadow: rgba(0,0,0,.35);
+      --maxw: 1100px;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--acc); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 28px 20px; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(6px);
+      background: rgba(10,10,10,.6);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-weight: 800; letter-spacing: .3px; }
+    .menu { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 14px; border-radius: 999px; background: var(--acc); color: #0a0a0a;
+      font-weight: 700; border: 0; cursor: pointer; box-shadow: 0 6px 24px var(--shadow);
+    }
+    .btn.ghost { background: var(--pill); color: var(--text); box-shadow: none; border: 1px solid var(--line); }
+    .hero { padding: 64px 20px 36px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 26px; align-items: center; }
+    .tag { display: inline-flex; gap: 8px; align-items: center; padding: 6px 12px; border-radius: 999px; background: var(--pill); color: var(--sub); font-weight: 600; font-size: 12px; }
+    h1 { font-size: clamp(28px, 5vw, 54px); line-height: 1.12; margin: 10px 0 12px; }
+    .lead { color: var(--sub); font-size: clamp(14px, 2vw, 18px); max-width: 70ch; }
+    .contact-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .card {
+      background: radial-gradient(1200px 600px at 100% -10%, rgba(255,255,255,.05), transparent 35%), var(--card);
+      border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: 0 8px 40px var(--shadow);
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    h2 { font-size: clamp(20px, 3.2vw, 30px); margin: 0 0 10px; }
+    h3 { font-size: 18px; margin: 0 0 8px; }
+    .muted { color: var(--sub); }
+    .list { margin: 0; padding-left: 18px; }
+    .pill { display: inline-block; background: var(--pill); border: 1px solid var(--line); padding: 6px 10px; border-radius: 999px; margin: 6px 6px 0 0; font-size: 12px; color: var(--sub); }
+    .footer { border-top: 1px solid var(--line); padding: 28px 0; margin-top: 32px; color: var(--sub); font-size: 14px; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">MOSTAFA HALIM</div>
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mostafa-halim-sabri/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">Data Analyst • Python • SQL • Power BI</span>
+        <h1>Turning data into clear, actionable insights.</h1>
+        <p class="lead">I'm <strong>Mostafa Mohamed Halim Sabri</strong> — a tech professional transitioning into data analysis and machine learning, driven by curiosity and a passion for turning data into decisions.</p>
+        <div class="contact-row">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+        <div class="muted" style="margin-top:10px; font-size:13px;">Nasr City, Cairo, Egypt • <a href="mailto:mostafahalim16392@gmail.com">mostafahalim16392@gmail.com</a> • <a href="tel:+201203112750">+20 1203112750</a></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Quick Profile</h3>
+        <p class="muted">Previously in systems & software testing (+ private math tutoring). Now focused on analytics: data wrangling, EDA, feature engineering, and model evaluation.</p>
+        <div>
+          <span class="pill">Python</span>
+          <span class="pill">Pandas</span>
+          <span class="pill">NumPy</span>
+          <span class="pill">scikit‑learn</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Excel</span>
+          <span class="pill">Power BI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap" id="about">
+    <div class="grid-2">
+      <section class="card">
+        <h2>Who is Mostafa?</h2>
+        <p>With experience in system administration, software testing, and five years of teaching mathematics, I bring strong analytical thinking, problem‑solving, and communication skills. I'm developing expertise in Python, machine learning, Excel, and Power BI to apply AI‑driven solutions that enhance and transform my future work in data analysis and technology.</p>
+      </section>
+      <section class="card">
+        <h2>Background</h2>
+        <ul class="list">
+          <li>AI Data Scientist Certification (DEPI) — Egyptian Ministry of Communications & IT</li>
+          <li>ISTQB Foundation — Software Testing</li>
+          <li>Embedded Systems Diploma</li>
+          <li>B.Sc. Electronics & Communication — Arab Academy, Cairo (2013–2018)</li>
+          <li>Graduation Project: Steam generator control for nuclear reactors</li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="experience" class="card" style="margin-top:18px;">
+      <h2>Experience</h2>
+      <div class="grid-2">
+        <div>
+          <h3>System Engineer — WAVZ, Cairo <span class="muted">(Aug 2022 – Present)</span></h3>
+          <ul class="list">
+            <li>Monitored systems, configured OS, and automated tasks to reduce downtime.</li>
+            <li>Used ticketing systems and supported incident response with clear runbooks.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Software Tester — GeTECH, Cairo <span class="muted">(Feb 2022 – Aug 2022)</span></h3>
+          <ul class="list">
+            <li>Executed 100+ test cases; tracked defects in JIRA; reduced bug rate by 30%.</li>
+            <li>Collaborated with engineers to reproduce issues and validate fixes.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:12px;">
+        <div>
+          <h3>Private Math Tutor <span class="muted">(2018 – Present)</span></h3>
+          <ul class="list">
+            <li>Taught high school mathematics; strengthened problem‑solving and communication.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Internships</h3>
+          <ul class="list">
+            <li>Graphic Era University (Embedded Systems)</li>
+            <li>Tegrom Electronics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="card" style="margin-top:18px;">
+      <h2>Skills & Services</h2>
+      <div class="grid-3">
+        <div>
+          <h3>Data Analysis & Reporting</h3>
+          <p class="muted">Transform raw data into clear insights using Python, SQL, Excel, and Power BI with clean reports & dashboards.</p>
+        </div>
+        <div>
+          <h3>Machine Learning (Beginner)</h3>
+          <p class="muted">Build simple models & classifiers with scikit‑learn, explain metrics (ROC‑AUC, PR, recall/precision) clearly.</p>
+        </div>
+        <div>
+          <h3>Software Testing</h3>
+          <p class="muted">Manual/regression testing, writing test cases, and tracking bugs with JIRA & Trello.</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:12px;">
+        <div>
+          <h3>System Monitoring</h3>
+          <p class="muted">Reliability via system health monitoring, ticketing, and simple task automation.</p>
+        </div>
+        <div>
+          <h3>Mathematics Tutoring</h3>
+          <p class="muted">Clear explanations and problem‑solving techniques for students.</p>
+        </div>
+        <div>
+          <h3>Toolbox</h3>
+          <p>
+            <span class="pill">Python</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">NumPy</span>
+            <span class="pill">scikit‑learn</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Excel</span>
+            <span class="pill">Power BI</span>
+            <span class="pill">Git/GitHub</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="card" style="margin-top:18px;">
+      <h2>Projects</h2>
+      <div class="grid-2">
+        <article>
+          <h3>Student Performance Insights <span class="muted">(Python + pandas)</span></h3>
+          <ul class="list">
+            <li>Cleaned & prepared dataset with pandas; generated descriptive statistics and charts (matplotlib).</li>
+            <li>Identified study habits & attendance as strong factors for success.</li>
+          </ul>
+          <p class="muted">Repo / notebook link can be added here → <em><a href="#" aria-label="Add GitHub link">Add GitHub</a></em></p>
+        </article>
+        <article>
+          <h3>Fraud Detection (Binary Classifier) <span class="muted">(scikit‑learn)</span></h3>
+          <ul class="list">
+            <li>Handled class imbalance; engineered behavioral features; evaluated with ROC‑AUC & PR curves.</li>
+            <li>Prioritized recall while controlling false positives.</li>
+          </ul>
+          <p class="muted">Repo link → <em><a href="#">Add GitHub</a></em></p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:12px;">
+        <article>
+          <h3>Customer Segmentation <span class="muted">(RFM + K‑Means)</span></h3>
+          <ul class="list">
+            <li>Built RFM features; clustered users; highlighted high‑value & churn‑risk cohorts.</li>
+            <li>Summarized results with concise visuals.</li>
+          </ul>
+          <p class="muted">Repo link → <em><a href="#">Add GitHub</a></em></p>
+        </article>
+        <article>
+          <h3>Sales KPI Dashboard <span class="muted">(SQL → Python/Power BI)</span></h3>
+          <ul class="list">
+            <li>Aggregated multi‑source sales data; metrics: Revenue, AOV, Conversion Rate, Top SKUs.</li>
+            <li>Delivered a monthly reporting dashboard.</li>
+          </ul>
+          <p class="muted">Live dashboard / repo → <em><a href="#">Add link</a></em></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:18px;">
+      <h2>Reach Out</h2>
+      <p class="muted">Let's collaborate. I'm open to roles in analytics, product insights, and ML‑driven problem solving.</p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:mostafahalim16392@gmail.com">mostafahalim16392@gmail.com</a><br>
+        <strong>Phone:</strong> <a href="tel:+201203112750">+20 1203112750</a><br>
+        <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mostafa-halim-sabri/" target="_blank" rel="noopener">linkedin.com/in/mostafa-halim-sabri</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap" style="padding:0">
+        © <span id="y"></span> Mostafa Mohamed Halim — Built with HTML & CSS. Hosted on GitHub Pages.
+      </div>
+    </footer>
+  </main>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
